@@ -41,7 +41,7 @@ const values = JSON.parse(JSON.stringify({
     pages: siteSettings.pages,
     fonts: defaultFonts,
     emails: { teamNotifications: true, clientConfirmations: true, bookingStatusEmails: true },
-    features: { whatsappButton: true, floatingCta: true, customCursor: true, smoothScroll: true, siteSearch: true, newsletter: true },
+    features: { whatsappButton: true, floatingCta: true, customCursor: true, smoothScroll: true, siteSearch: true, newsletter: true, consultantStep: false },
   },
 }));
 
