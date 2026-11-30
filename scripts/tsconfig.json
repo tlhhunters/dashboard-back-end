@@ -1,0 +1,11 @@
+{
+  // Scripts run only through tsx and import the website's source (written for a bundler),
+  // so they resolve modules like a bundler. Server code in src/ uses nodenext (../tsconfig.json).
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "noEmit": true
+  },
+  "include": ["./**/*", "../src/**/*"]
+}
